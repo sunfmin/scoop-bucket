@@ -1,13 +1,13 @@
 {
-    "version": "0.1.41",
+    "version": "0.1.42",
     "description": "Keeps an agent's secrets in a 1Password vault through a service account",
     "homepage": "https://github.com/sunfmin/optokens",
     "license": "Proprietary",
 
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/optokens-v0.1.41/optokens-0.1.41-windows-x86_64.zip",
-            "hash": "91710fecd151be9a37c74e1515c00b82cdea7b583ffd5dfa3174c6bb2a6a22b9"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/optokens-v0.1.42/optokens-0.1.42-windows-x86_64.zip",
+            "hash": "0e8387b4a53a20cd283ec304e255498c2e33b876dc09fdba684b85e0fd2e6465"
         }
     },
     "bin": "optokens.exe",
