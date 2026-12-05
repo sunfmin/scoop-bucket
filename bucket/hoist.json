@@ -1,12 +1,12 @@
 {
-    "version": "0.1.13",
+    "version": "0.1.14",
     "description": "The hoist binary: parses a command into a Request, carries it to handle, prints its Answer",
     "homepage": "https://github.com/sunfmin/hoist",
 
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/hoist-v0.1.13/hoist-0.1.13-windows-x86_64.zip",
-            "hash": "fc455631addc99a263ee2f0c8f771eb1d20f80c454f981cb8e869c0f0c477eb6"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/hoist-v0.1.14/hoist-0.1.14-windows-x86_64.zip",
+            "hash": "2721b15dc2617b962227f90a0f9d60bc77c8b29f41a856d500a3946a1758301e"
         }
     },
     "bin": "hoist.exe"
