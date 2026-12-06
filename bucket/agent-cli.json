@@ -1,12 +1,12 @@
 {
-    "version": "0.1.29",
+    "version": "0.1.30",
     "description": "How every command-line tool is built here, as a tool whose help is the manual",
     "homepage": "https://github.com/sunfmin/agent-cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/agent-cli-v0.1.29/agent-cli-0.1.29-windows-x86_64.zip",
-            "hash": "91c02342fa8a33a3b2235537149e035b1dd36e662957418e86089de8610a44ed"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/agent-cli-v0.1.30/agent-cli-0.1.30-windows-x86_64.zip",
+            "hash": "358463ae3fad6bc41b17f044ce48d700d9b322bfcab9686536ba7d8769bcd50c"
         }
     },
     "bin": "agent-cli.exe"
