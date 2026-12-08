@@ -1,12 +1,12 @@
 {
-    "version": "0.1.57",
+    "version": "0.1.58",
     "description": "The frictionfit binary: parses a command into a Request, carries it to handle, prints its Answer",
     "homepage": "https://github.com/sunfmin/frictionfit",
 
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/frictionfit-v0.1.57/frictionfit-0.1.57-windows-x86_64.zip",
-            "hash": "10c28c1c2ed4fa88177613ae0510c3bd32ba06a88a89d84681cdf17574ccd55e"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/frictionfit-v0.1.58/frictionfit-0.1.58-windows-x86_64.zip",
+            "hash": "1b4a38a7d35c0627fd26e636877929977c437ceda1d7fe27ad227f364a287abf"
         }
     },
     "bin": "frictionfit.exe"
