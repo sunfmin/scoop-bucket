@@ -1,12 +1,12 @@
 {
-    "version": "0.1.75",
+    "version": "0.1.76",
     "description": "The agent-xcode binary: parses a command into a Request, carries it to handle, prints its Answer",
     "homepage": "https://github.com/sunfmin/agent-xcode",
 
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/agent-xcode-v0.1.75/agent-xcode-0.1.75-windows-x86_64.zip",
-            "hash": "df4e7beeec4ae156ebdb89d18e07a7b753297dc892577de51d742083aee01587"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/agent-xcode-v0.1.76/agent-xcode-0.1.76-windows-x86_64.zip",
+            "hash": "eac6d7244f35d2f823f83011cf15c6581bdd0dc90103cbd9bb9976645f3b6796"
         }
     },
     "bin": "agent-xcode.exe"
