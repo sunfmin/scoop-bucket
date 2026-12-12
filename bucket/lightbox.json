@@ -1,12 +1,12 @@
 {
-    "version": "0.1.108",
+    "version": "0.1.109",
     "description": "The lightbox binary: parses a command into a Request, carries it to handle, prints its Answer",
     "homepage": "https://github.com/sunfmin/lightbox",
 
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/lightbox-v0.1.108/lightbox-0.1.108-windows-x86_64.zip",
-            "hash": "c5c16cbe98023d1a01550c464b93fb430f8aa4568fb5f30ccbaabc9827f6e43c"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/lightbox-v0.1.109/lightbox-0.1.109-windows-x86_64.zip",
+            "hash": "ecbbee524b08294b60909805ec29e209b2dcd3f0c279a1d5be406d14ed1b7829"
         }
     },
     "bin": "lightbox.exe"
