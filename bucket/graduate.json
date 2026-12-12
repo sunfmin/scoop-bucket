@@ -1,12 +1,12 @@
 {
-    "version": "0.1.83",
+    "version": "0.1.84",
     "description": "The graduate binary: parses a command into a Request, carries it to handle, prints its Answer",
     "homepage": "https://github.com/sunfmin/graduate",
 
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/graduate-v0.1.83/graduate-0.1.83-windows-x86_64.zip",
-            "hash": "1256b0a3ac737e2087e063292bf3578ed81a3e9b80a257f31a9807cdf5362bd1"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/graduate-v0.1.84/graduate-0.1.84-windows-x86_64.zip",
+            "hash": "f3af2f400f0e59dbe6909bc74d84cb219475881e3991f1243bdac134cc9fe9e4"
         }
     },
     "bin": "graduate.exe"
