@@ -1,12 +1,12 @@
 {
-    "version": "0.1.97",
+    "version": "0.1.98",
     "description": "Finds where agents read a tool's source because its help fell short",
     "homepage": "https://github.com/sunfmin/frictionfit",
 
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/frictionfit-v0.1.97/frictionfit-0.1.97-windows-x86_64.zip",
-            "hash": "537da4f816c1171486af806776cb6ef40002ca5bc5d38c04de4e7634ae532583"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/frictionfit-v0.1.98/frictionfit-0.1.98-windows-x86_64.zip",
+            "hash": "7d822e9ad438e36611dfab48154ef75eb1dc78ac5eaf7e0f26c57cfa62e8bb56"
         }
     },
     "bin": "frictionfit.exe"
