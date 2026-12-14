@@ -1,12 +1,12 @@
 {
-    "version": "0.1.95",
+    "version": "0.1.96",
     "description": "Deploys a service to cloud VMs: migrations, rollouts, rollbacks and secrets",
     "homepage": "https://github.com/sunfmin/hoist",
 
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/hoist-v0.1.95/hoist-0.1.95-windows-x86_64.zip",
-            "hash": "d90690301d1b5fbfc4719d1789649ab2a16f001c89bd51e414253e6d03eb0ac4"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/hoist-v0.1.96/hoist-0.1.96-windows-x86_64.zip",
+            "hash": "c710e49f02bd76cd41c752e66cf6f700e36c8a6c26ce7c4a49f3725f2d7ff1bd"
         }
     },
     "bin": "hoist.exe"
