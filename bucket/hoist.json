@@ -1,12 +1,12 @@
 {
-    "version": "0.1.93",
-    "description": "The hoist binary: parses a command into a Request, carries it to handle, prints its Answer",
+    "version": "0.1.94",
+    "description": "Deploys a service to cloud VMs: migrations, rollouts, rollbacks and secrets",
     "homepage": "https://github.com/sunfmin/hoist",
 
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/hoist-v0.1.93/hoist-0.1.93-windows-x86_64.zip",
-            "hash": "bbe59a8c6bc065173854e16291d64cb18d14b3d93bbe1051b6bb45daff73db4d"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/hoist-v0.1.94/hoist-0.1.94-windows-x86_64.zip",
+            "hash": "6075d292ef801b13a86abbf4d0c7ed9c2cafbb6d4634546a0b604220862ae2c3"
         }
     },
     "bin": "hoist.exe"
