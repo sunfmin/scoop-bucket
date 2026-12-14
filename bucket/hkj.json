@@ -1,13 +1,13 @@
 {
-    "version": "0.1.26",
+    "version": "0.1.27",
     "description": "Answers questions about a company's books from a Chanjet 好会计 backup",
     "homepage": "https://github.com/sunfmin/hkj",
     "license": "Proprietary",
     "depends": "curl",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/hkj-v0.1.26/hkj-0.1.26-windows-x86_64.zip",
-            "hash": "ef64a43dbffd0aec65881cd52211817146ed805801d34b201a044f3f8efb78fd"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/hkj-v0.1.27/hkj-0.1.27-windows-x86_64.zip",
+            "hash": "83e1ad2aa34836c3b3867d5d6336a9d3600a85800bb5005574954aabfbb139a6"
         }
     },
     "bin": "hkj.exe",
