@@ -1,13 +1,13 @@
 {
-    "version": "0.1.23",
-    "description": "Loads a Chanjet 好会计 backup into MySQL and answers questions about the books",
+    "version": "0.1.24",
+    "description": "Answers questions about a company's books from a Chanjet 好会计 backup",
     "homepage": "https://github.com/sunfmin/hkj",
     "license": "Proprietary",
     "depends": "curl",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/hkj-v0.1.23/hkj-0.1.23-windows-x86_64.zip",
-            "hash": "5bed566ff78733d5d93b9b50d26371a1b28ccbe44ed37ca0a47562214075873a"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/hkj-v0.1.24/hkj-0.1.24-windows-x86_64.zip",
+            "hash": "1c51a73fa71b8ba08a1fee5352ddb357e724967aba01b5801bafb62290c00ede"
         }
     },
     "bin": "hkj.exe",
