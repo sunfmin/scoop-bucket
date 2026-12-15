@@ -1,12 +1,12 @@
 {
-    "version": "0.1.99",
+    "version": "0.1.100",
     "description": "Takes a demo to production, accounting for everything it does with evidence",
     "homepage": "https://github.com/sunfmin/graduate",
 
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/graduate-v0.1.99/graduate-0.1.99-windows-x86_64.zip",
-            "hash": "62295492bf1488f62784128e50fa511b210ebe5a553b68cdb995dd10d0b91c63"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/graduate-v0.1.100/graduate-0.1.100-windows-x86_64.zip",
+            "hash": "611cab61bc1ea51bb9638c4f4872e8f76d0ec41290dc64d29fd7f1ea00fa3913"
         }
     },
     "bin": "graduate.exe"
