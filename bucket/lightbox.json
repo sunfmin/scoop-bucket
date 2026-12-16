@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/sunfmin/homebrew-tap/releases/download/lightbox-v0.1.141/lightbox-0.1.141-windows-x86_64.zip",
-            "hash": "898bca149f5595674d74a5c64bc104043fbd6bc292fea4f52acf89fc5eb53e1f"
+            "hash": "9e2e649e4d7f8b394e11f43e84c3f44fdcebce3043fc7ec76a448c0e4659f806"
         }
     },
     "bin": "lightbox.exe"
