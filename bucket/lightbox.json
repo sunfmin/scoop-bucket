@@ -1,12 +1,12 @@
 {
-    "version": "0.1.142",
+    "version": "0.1.143",
     "description": "Puts screens before a person for review and brings their feedback back as issues",
     "homepage": "https://github.com/sunfmin/lightbox",
 
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/lightbox-v0.1.142/lightbox-0.1.142-windows-x86_64.zip",
-            "hash": "12dc07ea5803c814656dad3ebfd0c7ad204197a00928c9caa8c976178ea92b07"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/lightbox-v0.1.143/lightbox-0.1.143-windows-x86_64.zip",
+            "hash": "071ef300755f08a72f4ba280ae9c3173f60e6a3cef24d82a2cdb426847a4cff9"
         }
     },
     "bin": "lightbox.exe"
