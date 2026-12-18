@@ -1,12 +1,12 @@
 {
-    "version": "0.1.118",
+    "version": "0.1.119",
     "description": "Builds, tests and render-checks Apple-platform apps through a gate agents run",
     "homepage": "https://github.com/sunfmin/agent-xcode",
 
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/agent-xcode-v0.1.118/agent-xcode-0.1.118-windows-x86_64.zip",
-            "hash": "2c56a3c4486755379a864c3f50b90c25f41ab5e8b8ab7fe1ff57f3fb31b852bd"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/agent-xcode-v0.1.119/agent-xcode-0.1.119-windows-x86_64.zip",
+            "hash": "a04db1b3a1ba7f8c687076a247c417181c323a247b20bfa48140b4c877c303fb"
         }
     },
     "bin": "agent-xcode.exe"
