@@ -1,12 +1,12 @@
 {
-    "version": "0.1.110",
+    "version": "0.1.111",
     "description": "Rules and generator for Rust CLIs whose help is the manual agents read first",
     "homepage": "https://github.com/sunfmin/agent-cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/agent-cli-v0.1.110/agent-cli-0.1.110-windows-x86_64.zip",
-            "hash": "5278baeeebda16c1d36fb803c3762fda7850b44ba16a69e3f1f9ecf7c1aae673"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/agent-cli-v0.1.111/agent-cli-0.1.111-windows-x86_64.zip",
+            "hash": "e8e2e8b485b476e08f083cf3b2b4a3e126663bc47bd4f80aa49fa2ea42ada59f"
         }
     },
     "bin": "agent-cli.exe"
