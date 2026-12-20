@@ -22,6 +22,8 @@ jobs:
         run: |
           $ErrorActionPreference = 'Stop'
           $env:SCOOP = Join-Path $env:RUNNER_TEMP 'scoop'
+          New-Item -ItemType Directory -Force "$env:SCOOP/shims", "$env:SCOOP/buckets", "$env:SCOOP/cache" | Out-Null
+          $env:PATH = "$env:SCOOP/shims;$env:PATH"
           $repo = Join-Path $env:SCOOP 'apps/scoop/current'
           git clone -q --depth 1 https://github.com/ScoopInstaller/Scoop.git $repo
           if ($LASTEXITCODE) { throw "Could not get Scoop" }
