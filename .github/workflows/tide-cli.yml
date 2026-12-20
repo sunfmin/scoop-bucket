@@ -1,0 +1,36 @@
+name: Tide CLI
+on:
+  pull_request:
+    paths: ['bucket/tide-cli.json', '.github/workflows/tide-cli.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [windows-2025, windows-11-arm]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install the published ZIP through Scoop
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:SCOOP = Join-Path $env:RUNNER_TEMP 'scoop'
+          New-Item -ItemType Directory -Force "$env:SCOOP/shims", "$env:SCOOP/buckets", "$env:SCOOP/cache" | Out-Null
+          $env:PATH = "$env:SCOOP/shims;$env:PATH"
+          $repo = Join-Path $env:SCOOP 'apps/scoop/current'
+          git clone -q --depth 1 https://github.com/ScoopInstaller/Scoop.git $repo
+          if ($LASTEXITCODE) { throw "Could not get Scoop" }
+          $manifest = Resolve-Path ./bucket/tide-cli.json
+          $version = (Get-Content $manifest -Raw | ConvertFrom-Json).version
+          & "$repo/bin/scoop.ps1" install "$manifest"
+          if ($LASTEXITCODE) { throw "Scoop installation failed" }
+          $reported = & "$env:SCOOP/apps/tide-cli/current/tide-cli.exe" --version
+          if ($LASTEXITCODE -or $reported -ne "tide-cli $version") { throw "Unexpected version $reported" }
+          Write-Output $reported

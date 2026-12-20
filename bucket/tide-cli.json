@@ -1,0 +1,25 @@
+{
+    "version": "0.1.68",
+    "description": "Rules and generator for MoonBit CLIs whose help is the manual agents read first",
+    "homepage": "https://github.com/sunfmin/tide-cli",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/sunfmin/tide-cli/releases/download/v0.1.68/tide-cli-0.1.68-windows-x86_64.zip",
+            "hash": "147655f9ad3a12831cae00c5f19d6dcdc9f01721098d39ff4d544947015f855e",
+            "extract_dir": "tide-cli-0.1.68-windows-x86_64"
+        }
+    },
+    "bin": "tide-cli.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/sunfmin/tide-cli/releases/download/v$version/tide-cli-$version-windows-x86_64.zip",
+                "extract_dir": "tide-cli-$version-windows-x86_64"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    }
+}
