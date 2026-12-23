@@ -1,5 +1,5 @@
 {
-    "version": "0.2.15",
+    "version": "0.2.16",
     "description": "Turns an online video into speech and on-screen text a model can answer from",
     "homepage": "https://github.com/sunfmin/inspectvideo",
     "license": "Proprietary",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/inspectvideo-v0.2.15/inspectvideo-0.2.15-windows-x86_64.zip",
-            "hash": "fc231107b7d80bf4afcaf94e29006be6891314083d261818d1d3c54608516d29"
+            "url": "https://github.com/sunfmin/homebrew-tap/releases/download/inspectvideo-v0.2.16/inspectvideo-0.2.16-windows-x86_64.zip",
+            "hash": "da471ca74a44cfe9580f40c124ea937f01484cd6aa69c40743373cb5b5c1a77a"
         }
     },
     "bin": "inspectvideo.exe",
