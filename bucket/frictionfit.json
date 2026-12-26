@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/sunfmin/homebrew-tap/releases/download/frictionfit-v0.1.150/frictionfit-0.1.150-windows-x86_64.zip",
-            "hash": "26e1737a479b7a8170301e13461aa43eaf0fef2654e53139ff3f2313280729b8"
+            "hash": "8acfefb6778c2da597d56493d45bda7a40f6f825a72a965b4d4a2f1402b45ef1"
         }
     },
     "bin": "frictionfit.exe"
