@@ -1,12 +1,12 @@
 {
-    "version": "0.1.123",
+    "version": "0.1.124",
     "description": "Takes a demo to production, accounting for everything it does with evidence",
     "homepage": "https://github.com/sunfmin/graduate",
 
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sunfmin/graduate/releases/download/v0.1.123/graduate-0.1.123-windows-x86_64.zip",
-            "hash": "625a12a0e90ce2095e6125f3ef73863646b0dd840bed25ebc39c3aaecfb2a8bb"
+            "url": "https://github.com/sunfmin/graduate/releases/download/v0.1.124/graduate-0.1.124-windows-x86_64.zip",
+            "hash": "109102493cd9f2ec8056e43c22f042052e4a8cfb86bd5378f911b3688c117c49"
         }
     },
     "bin": "graduate.exe"
